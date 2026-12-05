@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablas en HTML</title>
+</head>
+<body>
+    <h1>Tablas en HTML</h1>
+    
+    <p>Una tabla se forma con las siguientes etiquetas:</p>
+    <ul>
+        <li>&lt;table&gt; = Etiqueta que abre la tabla</li>
+        <ul>
+            <li>&lt;tr&gt; = Fila de la tabla</li>
+            <ul>
+                <li>&lt;th&gt; = Encabezado de la tabla  <i>(para los nombres de las columas)</i></li>
+                <li>&lt;td&gt; = Dato de la tabla <i>(para la información de las celdas)</i></li>
+            </ul>
+        </ul>
+    </ul>
+
+    <p>La tabla puede llevar los sigueintes atributos:</p>
+    <ul>
+        <li>border = "1"      -- Para hacer visibles los bordes de la tabla</li>
+        <li>colspan = "2"       --Para expandir la celda <i>N</i> cantidad de columnas</li>
+    </ul>
+
+
+
+
+    <table border="1">
+        <tr>
+            <th>Nombre</th>
+            <th>Apellido</th>
+            <th>Pais</th>
+        </tr>
+        <tr>
+            <td>Ángel</td>
+            <td>Velasco</td>
+            <td>México</td>
+        </tr>
+        <tr>
+            <td>Victor</td>
+            <td>Robles</td>
+            <td>España</td>
+        </tr>
+        <tr>
+            <td>Ejemplo</td>
+            <td colspan="2">Expandido</td>
+            
+        </tr>
+    </table>
+
+</body>
+</html>
