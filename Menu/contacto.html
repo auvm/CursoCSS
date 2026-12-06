@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú de repaso</title>
+
+    <!--Menú de repaso || auvm || 6 diciembre 2026-->
+</head>
+<body>
+    <h1>Mi primera web</h1>
+    <ul>
+        <li><a href="./index.html">Página principal</a></li>
+        <li><a href="./contenidos.html">Contenidos</a></li>
+        <li><a href="./contacto.html">Contacto</a></li>
+        <!--atributo target="_blank" indica que la página se abra en otra ventana del navefador-->
+        <li><a href="https://www.google.com/" target="_blank">Google</a></li>
+    </ul>
+
+    <hr/>
+
+    <!--Contenido de index.html-->
+    <h2>Formulario de contacto</h2>
+    <form action="#">
+        <p>
+            <label for="nombre">Nombres</label>
+            <input type="text" name="nombre" placeholder="Ingresa tu nombre">
+        </p>
+        <p>
+            <label for="nombre">Apellidos</label>
+            <input type="text" name="Apellidos" placeholder="Ingresa tus apellidos">
+        </p>
+        <p>
+            <label for="comentario">Comentario</label>
+            <textarea name="comentario" id="textarea_comentario"></textarea>
+        </p>
+        <p>
+            <label for="edad">Edad</label>
+            <select name="edad" id="select_edad">
+                <option value="18">Mayor de edad</option>
+                <option value="17">Menor de edad</option>
+            </select>
+        </p>
+
+        <input type="submit" value="Enviar">
+    </form>
+    
+</body>
+</html>

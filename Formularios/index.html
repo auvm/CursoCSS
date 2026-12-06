@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios en HTML</title>
+</head>
+<body>
+    <h1>Formulario</h1>
+
+    <p>En una etiqueta &lt;form&gt; se tienen los siguientes atributos:</p>
+    <ul>
+        <li>action = <i>"acción a realizar en JavaScript"</i></li>
+        <li>method = <i>"método http a realizar"</i></li>
+    </ul>
+
+    <p>Un campo de formulario debe tener una etiqueta &lt;label&gt; y una etiqueta &lt;input&gt;</p>
+    <ul>
+        <li>&lt;label&gt;:</li>
+        <ul>
+            <li>for=<i>"nombre del input al que corresponde"</i></li>
+        </ul>
+        <li>&lt;input&gt;:</li>
+        <ul>
+            <li>type="tipo de input"</li>
+            <li>placeholder = <i>"Texto indicativo"</i></li>
+        </ul>
+    </ul>
+
+    <p>Al final pero dentro de la etiqueta &lt;form&gt; se añade el botón para enviar el formulario, el cual es un &lt;input&gt; de tipo submit.</p>
+    <ul>
+        <li>&lt;input type="submit" value=<i>Texto del botón</i>&gt;</li>
+    </ul>
+    <hr/>
+
+    <h2>Ejemplo</h2>
+
+    <form action="" method="">
+        <p>
+            <label for="nombre">Nombre:</label>
+            <input type="text" placeholder="Escribre tu nombre" name="nombre" id="input_name">
+        </p>
+        <p>
+            <label for="descripcion">Descripción:</label>
+            <textarea name="descripcion" id="textarea_descripcion" placeholder="Descripción"></textarea>
+        </p>
+        <p>
+            <label for="genero">Genero:</label><br/>
+            <input type="radio" name="genero" value="hombre">Hombre<br/>
+            <input type="radio" name="genero" value="mujer">Mujer<br/>
+            <input type="radio" name="genero" value="Nada">Nada<br/>
+        </p>
+
+        <p>
+            <label for="sexo">Sexo:</label>
+            <select name="sexo" id="select_sexo">
+                <option value="masculino">Masculino</option>
+                <option value="femenino">Femenino</option>
+                <option value="nada">Nada</option>
+            </select>
+        </p>
+
+        <input type="submit" value="Enviar">
+    </form>
+
+</body>
+</html>
