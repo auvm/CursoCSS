@@ -1,0 +1,48 @@
+/* SELECTORES */
+
+
+
+/* SELECTOR UNIVERSAL */
+*{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0px;
+    padding: 0px;
+}
+
+/* SELECTOR DE ETIQUETA - Cuando se selecciona por el nombre de la etiqueta tal cual*/
+
+h1{
+    color:yellowgreen;
+    font-size: 45px;
+}
+
+a{
+    color: green;
+    text-decoration: none;
+    
+}
+
+/* Esto es un selector compuesto, dando especificidad de la ubicación de la etiqueta */
+footer a{
+    color: khaki;
+    font-size: 24px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+/* SELECTOR DE IDs*/
+#descripcion {
+    border: 1px solid black;
+    margin: 10px;
+    padding: 10px;
+    text-align: justify;
+}
+
+#titulo {
+    background-color: blue;
+    border: 5px dashed blanchedalmond;
+}
+
+/* SELECTOR DE CLASE */
+
+/* SELECTOR DE ATRIUTO */
