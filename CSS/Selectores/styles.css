@@ -5,8 +5,7 @@
 /* SELECTOR UNIVERSAL */
 *{
     font-family: Verdana, Geneva, Tahoma, sans-serif;
-    margin: 0px;
-    padding: 0px;
+    
 }
 
 /* SELECTOR DE ETIQUETA - Cuando se selecciona por el nombre de la etiqueta tal cual*/
@@ -19,7 +18,6 @@ h1{
 a{
     color: green;
     text-decoration: none;
-    
 }
 
 /* Esto es un selector compuesto, dando especificidad de la ubicación de la etiqueta */
@@ -30,7 +28,7 @@ footer a{
 }
 
 
-/* SELECTOR DE IDs*/
+/* SELECTOR DE ID - Los ID son para elementos únicos*/
 #descripcion {
     border: 1px solid black;
     margin: 10px;
@@ -43,6 +41,58 @@ footer a{
     border: 5px dashed blanchedalmond;
 }
 
-/* SELECTOR DE CLASE */
+/* SELECTOR DE CLASE - Una Clase es para múltiples elementos y cada elemento puede tener múltiples clases*/
+.parrafo{
+    font-style: italic;
+    font-weight: bold;
+    text-align: justify;
+}
+
+.parrafoTipo1{
+    background-color: green;
+    color: azure;
+}
+
+.parrafoTipo2{
+    background-color: orange;
+    color: black;
+}
+
 
 /* SELECTOR DE ATRIUTO */
+#usuario form{
+    border: 5px solid blueviolet;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    padding: 20px;
+}
+
+#usuario form *{
+    display: block;
+    
+}
+
+/* Esto indica "los elementos input con el atributa type="text" */
+input[type="text"]{
+    padding: 5px;
+    width: 300px;
+    margin: 10px 0px;
+    
+}
+
+input[type="submit"]{
+    padding: 15px;
+    background-color: rgb(10, 173, 210);
+    color: aliceblue;
+    text-transform: uppercase;
+    border: 1px solid black;
+    cursor: pointer;
+}
+
+
+/* SELECTORES DE HIJO */
+
+/* Para darle estilo a los hijos de la lista */
+#menu > li > a {
+    color: brown;
+}

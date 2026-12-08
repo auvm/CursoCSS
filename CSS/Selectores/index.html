@@ -8,9 +8,14 @@
     <body>
         
         <h1 id="titulo">Aprendiendo CSS programación web</h1>
-        <ul>
+        <ul id="menu">
             <li><a href="#">Inicio</a></li>
             <li><a href="#">Temario</a></li>
+                <ul>
+                    <li><a href="#">HTML</a></li>
+                    <li><a href="#">CSS</a></li>
+                    <li><a href="#">LESS</a></li>
+                </ul>
             <li><a href="#">Reseñas</a></li>
             <li><a href="#">Contacto</a></li>
             
@@ -21,17 +26,32 @@
 
             <h2>Descripción del curso</h2>
 
-            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Culpa, eius.</p>
+            <p class="parrafo parrafoTipo1">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Culpa, eius.</p>
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In, cupiditate. Totam doloribus delectus iure ab nemo, placeat aperiam nobis debitis ut id laudantium molestiae neque quae quos aspernatur sit? Ut.</p>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. A reiciendis inventore qui beatae deserunt quas quaerat iure. Dolor, perspiciatis earum aliquid voluptatem fuga cumque tenetur!</p>
+            <p class="parrafo parrafoTipo1">Lorem ipsum dolor sit amet consectetur adipisicing elit. A reiciendis inventore qui beatae deserunt quas quaerat iure. Dolor, perspiciatis earum aliquid voluptatem fuga cumque tenetur!</p>
         </div>
 
 
         <footer>
             <hr/>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci, velit.</p>
+            <p class="parrafo parrafoTipo2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem dolores veniam aliquam dolor quibusdam incidunt mollitia! Similique reprehenderit, ipsum repellat vero neque fugiat quidem cum?</p>
             <p><a href="#">Todos los derechos reservados &copy;</a></p>
         </footer>
+
+        <div id="usuario">
+            <form action="#">
+                <label for="nombres">Nombres:</label>
+                <input type="text" name="nombres" id="nombres"/>
+
+                <label for="apellido1">Apellido paterno:</label>
+                <input type="text" name="apellido1" id="apellido1"/>
+
+                <label for="apellido2">Apellido materno:</label>
+                <input type="text" name="apellido2" id="apellido2"/>
+                
+                <input type="submit" name="submit" id="submit" value="Enviar"/>
+            </form>
+        </div>
 
     </body>
 </html>

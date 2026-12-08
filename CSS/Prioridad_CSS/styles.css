@@ -1,0 +1,24 @@
+
+h1{
+    color:yellowgreen;
+    font-size: 45px;
+}
+
+
+/* PRIORIDAD */
+
+/* Esta combinación de selectores es más especifica que un selector de etiqueta común, por lo que se aplica por encima de esos selectotes*/
+#saludo h1{
+    background-color: orange;
+    border-color: black;
+}
+
+h1{
+    background-color: purple;
+    color: whitesmoke;
+}
+
+/* Para imponer una precedencia sobre todos los demás selectores, se usa el !important */
+h1{
+    background-color: rgb(31, 135, 143) !important;
+}
