@@ -16,7 +16,7 @@ h3{
 }
 
 p{
-    font-family: Liberation Serif;
-    font-size: 1.5em;
-    font-weight: bold;
+    /* Aquí solo se selecciona la fuente likeada */
+    font-family: "Rubik", sans-serif;
+    
 }

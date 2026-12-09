@@ -1,0 +1,39 @@
+@font-face{
+    font-family:"NunitoFontCustom";
+    src: url("./Fonts/Nunito/Nunito-Italic-VariableFont_wght.ttf");
+}
+
+
+
+body{
+    
+    /* colores por nombre */
+    background-color: black;
+    font-family: "NunitoFontCustom", "Comic Sans MS";
+}
+
+h1{
+    
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 4em;
+    font-style: italic;
+
+    /* colores hexadecinal */
+    color: #9932CC;
+}
+
+h3{
+    font-family: Comic Sans MS;
+    font-size: 2em;
+    font-style: oblique;
+
+
+    /* colores rgb */ 
+    color: rgb(47, 79, 79);
+
+}
+
+p{
+    /* colores rgb + alpha (transparencia) */
+    color: rgba(90, 300, 200, .8);
+}
