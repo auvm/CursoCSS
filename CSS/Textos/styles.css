@@ -1,0 +1,76 @@
+@font-face {
+    font-family: "CardoCustom";
+    src: url(./Fonts/Cardo/Cardo-Regular.ttf);
+}
+
+body{
+    background: #F0EFE0;
+    font-family: "CardoCustom";
+    font-size: 1.3rem;
+    
+}
+
+p{
+    font-weight: bold;
+}
+
+.code{
+    font-family: "Noto Sans Mono";
+    font-weight: bold;
+}
+
+#caja1{
+    border: 2px solid black;
+    padding: 10px;
+    margin-top: 20px;
+
+    text-align: center;
+    line-height: 60px;
+    color: #304B8E;
+    
+}
+
+#caja2{
+    border: 2px solid black;
+    padding: 10px;
+    margin-top: 20px;
+
+
+    text-transform: uppercase;
+    text-decoration: line-through;
+    
+}
+
+
+#caja3{
+    border: 2px solid black;
+    padding: 10px;
+    margin-top: 20px;
+    
+
+    text-transform: lowercase;
+    text-decoration: underline;
+    
+}
+
+#caja4{
+    border: 2px solid black;
+    padding: 10px;
+    margin-top: 20px;
+    
+
+    text-align: justify;
+    text-indent: 25px;
+    
+}
+
+#caja5{
+    border: 2px solid black;
+    padding: 10px;
+    margin-top: 20px;
+    
+
+    word-spacing: 45px;
+    letter-spacing: 25px;
+    
+}
