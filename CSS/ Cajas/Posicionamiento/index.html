@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles.css">
+    <title>Modelo de cajas</title>
+</head>
+<body>
+    <h1>Posicionamiento de cajas en HTML con CSS</h1>
+
+    <p>En este ejemplo posiciono las cajas (display <b>block</b>) a la izquierda, con la propiedad <b>float: left;</b> para que aparezcan en linea ordenadas a la izquierda. Pero esto implica que todo el contenido subsecuente se organice de la misma manera. Para evitar eso y dar un salto de linea después de las cajas uso un <b>div</b> auxiliar que llamo<b>"ClearFix"</b> para indicar que apartir de ahí se debe resetear el posicicionamiento de <b>float</b> ya sea <b>right</b> o <b>left</b>.</p>
+    <br/>
+    <p>De esta forma el contenido subsecuente a las cajas se posiciona como normalmente lo haría.</p>
+
+
+
+    <!-- Elementos flotados -->
+    <section class="cajas">
+        <div class="caja">
+        Contenido caja 1
+    </div>
+
+    <div class="caja">
+        Contenido caja 2
+    </div>
+    </section>
+
+    <!-- Elemento auxiliar reset -->
+    <div class="ClearFix"></div>
+
+
+    <!-- Elementos no flotados -->
+    <h1>Contenido después de las cajas flotantes</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis atque velit asperiores qui itaque, nobis cum quam placeat numquam, debitis porro labore ut. Porro libero animi quos dolore aperiam perferendis omnis sapiente, eligendi nesciunt! Enim.</p>
+    
+</body>
+</html>

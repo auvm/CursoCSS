@@ -1,0 +1,120 @@
+@font-face {
+    font-family: "monoCustom";
+    src: url(./Cascadia_Mono/CascadiaMono-VariableFont_wght.ttf);
+}
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background-color: black;
+    font-family: "monoCustom";
+}
+
+.container{
+
+    color: rgb(171 221 245);
+    /* text-shadow: desplaz_horizontal desplaz_vertical - desenfoque - color; */
+    text-shadow: 4px 4px 2px #1e293b;
+
+
+    width: 90%;
+    height: 80vh;
+    background-color: rgb(41 97 246);
+
+
+    margin: 30px auto;
+    
+    /* para después posicionar al fondo la etiqueta del curr_file */
+    position: relative;
+}
+
+h1{
+    padding-top: 25px;
+    padding-left: 25px;
+    text-decoration: underline;
+    text-decoration-style:double;
+    text-underline-offset: 10px;
+}
+p{
+    font-size: 1.6rem;
+}
+.content{
+    /* arriba abajo - izquierda derecha */
+    margin: 60px 120px;
+}
+
+.container .list{
+    margin-top: 50px;
+}
+.content li{
+    margin-left: 60px;
+    line-height: 40px;
+    list-style-type: square;
+}
+
+.progressbar{
+    margin-top: 50px;
+    margin-left: 120px;
+    margin-right: 120px;
+    
+}
+
+.bar{
+    margin-top: 10px;
+    padding: 15px 9px;
+    height: 8vh;
+    border: 2px solid rgb(171 221 245);
+}
+
+.bar .indicator{
+    height: 100%;
+    width: 6%;
+    background-color: rgb(171 221 245);
+}
+
+footer{
+    font-size: 1.4rem;
+    color: black;
+    /* text-shadow: desplaz_horizontal desplaz_vertical - desenfoque - color; */
+    text-shadow: 0px 0px 0px;
+    
+    
+    height: 5%;
+    width: 100%;
+    background-color: rgb(171 221 245);
+    
+    
+    /* para posicionar hasta abajo el archivo actual curr_file */
+    position: absolute;
+    bottom: 0px;
+}
+
+.curr_title{
+    display: flex;
+    align-items: center;
+    justify-content: left;
+
+    border-left: 3px solid black;
+    padding-left: 10px;
+    
+    width: 10vw;
+    height: 100%;
+
+    float: right;
+}
+
+.curr_file{
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    
+
+    width: 15vw;
+    height: 100%;
+    
+    float: right;
+}
