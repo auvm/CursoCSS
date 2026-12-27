@@ -1,0 +1,59 @@
+#texto1{
+
+    /* 
+      text-shadow: eje X - eje Y - Difuminado(en todas direcciones) - Color
+      (un valor negativo [-] invierte la dirección del eje]
+    */
+    text-shadow: 0px 0px 2px green
+}
+#texto2{
+    text-shadow: 15px 0px 2px green
+}
+#texto3{
+    text-shadow: 0px 15px 2px green
+}
+
+
+.caja{
+    width: 250px;
+    height: 250px;
+    background-color: rgb(179, 210, 236);
+    text-align: center;
+    line-height: 250px;
+}
+
+
+/* 
+    box-shadow: eje X - eje Y - Difuminado(en todas direcciones) - Color
+    (un valor negativo [-] invierte la dirección del eje]
+*/
+#sombra-der-abajo{
+    box-shadow: 10px 10px 0px black;
+}
+#sombra-izq-abajo{
+    box-shadow: -10px 10px 0px black;
+}
+#sombra-der-arriba{
+    box-shadow: 10px -10px 0px black;
+}
+#sombra-izq-arriba{
+    box-shadow: -10px -10px 0px black;
+}
+#sombra-difuminado{
+    box-shadow: 0px 0px 15px black;
+}
+
+/* 
+    Las propiedades de este shorthand property definen los bordes en dirección 
+    de las maneceillas del reloj.
+
+    border-radius: superios_izq superior_der inferior_derecho inferior_izquierdo 
+*/
+
+#bordes-individuales{
+    border-radius: 10px 40px 60px 5px;
+}
+
+#bordes-redondos{
+    border-radius: 50%;
+}
