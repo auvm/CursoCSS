@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ejercicio completo con HTML y CSS</title>
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!--Ejercicio completo con HTML y CSS
+    1. (HECHO) Crear un documento HTML y vincularlo con un CSS
+    2. (HECHO) Crear una estructura HTML que cuente con un CONTENEDOR GENERAL, CABECERA, MENU, BARRA LATERAL, SECCIÓN DE CONTENIDO PRINCIPAL, ELEMENTOS DENTRO DEL CONTENEDOR PRINCIPAL Y FOOTER.
+    3. (HECHO) Todo el contenido debe estar dentro del contenedor general y su ancho será de 1200px y estar centrado.
+    4. (HECHO) Header debe ocupar el 100% del ancho y tener un texto grande centrado.
+    5. (HECHO) Menu debe tener los elementos uno al lado del otro
+    6. (HECHO) El contenido principal debe tener un ancho del 70%
+    7. (HECHO) El contenido dentro del contenedor principal debe ser una cuadricula con 4 lineas de 2 cajas.
+    8. (HECHO) La barra lateral debe tener un ancho del 30%
+    9. El footer debe tener un ancho del 100% del div que lo contiene y estar abajo del todo.
+    -->
+
+    <div id="general">
+      <header id="header">
+        <h1>Ejercicio completo con HTML y CSS</h1>
+      </header>
+
+      <nav id="menu">
+        <ul>
+          <li><a href="#">Inicio</a></li>
+          <li><a href="#">Artículos</a></li>
+          <li><a href="#">Categorías</a></li>
+          <li><a href="#">Contacto</a></li>
+        </ul>
+        <div class="clearFix"></div>
+      </nav>
+
+      <section id="contenido">
+        <h1>Cajas del contenido principal</h1>
+        <div class="caja">
+          <h2>Caja 1</h2>
+        </div>
+        <div class="caja sombra-interior">
+          <h2>Caja 2</h2>
+        </div>
+        <div class="caja">
+          <h2>Caja 3</h2>
+        </div>
+        <div class="caja">
+          <h2>Caja 4</h2>
+        </div>
+        <div class="caja">
+          <h2>Caja 5</h2>
+        </div>
+        <div class="caja">
+          <h2>Caja 6</h2>
+        </div>
+        <div class="caja">
+          <h2>Caja 7</h2>
+        </div>
+        <div class="caja">
+          <h2>Caja 8</h2>
+        </div>
+      </section>
+
+      <aside id="lateral">
+        <div class="caja">
+          <h2>Elemento de la barra lateral</h2>
+          <p>
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Earum,
+            molestias dolorem consequatur magni unde asperiores odit quo a odio
+            eum perspiciatis voluptas saepe excepturi modi eos error. Repellat,
+            eum sit, architecto sed accusamus ullam quo est, consectetur vero
+            minima cumque repellendus. Vitae, explicabo praesentium. Dignissimos
+            praesentium, id nesciunt, veritatis laborum aliquid tenetur sint
+            doloribus distinctio deserunt culpa cumque ab alias tempore magnam
+            nam autem aut error ad vero perspiciatis necessitatibus natus ut
+            dolorem! Labore eius ex tenetur distinctio esse, soluta deserunt
+            nemo. Ea, eveniet neque quos debitis velit voluptates voluptatum
+            iure nesciunt, officiis sequi eius in suscipit, dolorem ipsam atque
+            dignissimos totam mollitia voluptatibus explicabo magnam quaerat
+            fuga quidem! Aliquam quisquam distinctio blanditiis asperiores quas,
+            eveniet aut aperiam iusto vitae consequatur praesentium, mollitia
+            omnis ipsa error, enim rem optio dolores id? Consequatur, cumque.
+            Sit quis provident blanditiis cumque quidem alias autem magnam
+            temporibus consequuntur facere. Magnam esse, dolor consectetur autem
+            illum, ex reprehenderit, deleniti quia obcaecati id expedita
+            aperiam? Quasi reiciendis maiores laborum quidem quam sequi
+            excepturi quia velit nobis? Eius inventore natus accusantium
+            recusandae rerum? Iste soluta quas hic asperiores incidunt.
+            Blanditiis odio aut maiores laboriosam error, tenetur non eaque
+            consequatur quia! Adipisci ipsam accusamus cumque labore quam
+            corrupti!
+          </p>
+        </div>
+      </aside>
+
+      <div class="clearFix"></div>
+
+      <footer id="footer">
+        <p>Todos los derechos reservados &copy; 2026 auvm.</p>
+      </footer>
+    </div>
+  </body>
+</html>
