@@ -1,0 +1,56 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+ul li{
+    font-size: 24px;    
+}
+
+/* pseudoclase para elegir al primer elemento de una lista */
+ul li:first-child{
+    color: rgb(5, 83, 146);
+    font-weight:bold;
+}
+
+/* pseudoclase para elegir al enésimo elemento de una lista */
+ul li:nth-child(4){
+    color: green;
+}
+
+/* pseudoclase para elegir al último elemento de una lista*/
+ul li:last-child{
+    color: rgb(232, 232, 7);
+}
+
+#mi-enlace{
+    font-size: 30px;
+    color: olivedrab;
+}
+
+/* pseudoclase para links que no han sido visitados*/
+#mi-enlace:link{
+    color: brown;
+}
+
+/* pseudoclase para links que ya han sido visitados*/
+#mi-enlace:visited{
+    color: purple;
+}
+
+/* pseudoclase para cuando se posiciona el cursor encima del enlace*/
+#mi-enlace:hover{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: yellow;
+    color: black;
+}
+
+input[type="text"]{
+    margin-top: 30px;
+    padding: 15px;    
+}
+
+/* pseudoclase para cuando se tiene el foco en un campo de un formulario*/
+input[type="text"]:focus{
+    border: 4px dashed rgb(195, 27, 55);
+    font-size: 25px;
+}
